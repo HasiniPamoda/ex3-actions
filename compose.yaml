@@ -1,0 +1,10 @@
+services:
+  web:
+    image: node:26.12.0
+    volumes:
+      - .:/usr/src/app
+    working_dir: /usr/src/app
+    dns:
+      - 8.8.8.8
+      - 1.1.1.1
+    command: sh -c "npm install && sleep inf"
